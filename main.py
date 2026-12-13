@@ -7,6 +7,6 @@ while t:
  s,e=map(g.find,'SE');D={s:0};q=[s]
  for x in q:
   for y in x-1,x+1,x-w,x+w:
-   if y not in D and g[y]!='#':D[y]=D[x]+1;q+=y,
+   if g[y]>'#'and y not in D:D[y]=D[x]+1;q+=y,
  a+=f"{D.get(e,-1)}\n"
 open('/output'+f[6:-2]+'out','w').write(a)
